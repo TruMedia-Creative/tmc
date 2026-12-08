@@ -35,7 +35,8 @@ useSeoMeta({
           <ProjectsSpotlightOverview2 :project="props.project" />
           <ProjectsSpotlightDetails2 :project="props.project" />
           <ProjectsSpotlightResults2 :results="props.project.results" />
-          <ProjectsSpotlightBeforeAfter2 :before-image="props.project.beforeImage"
+          <ProjectsSpotlightBeforeAfter2
+:before-image="props.project.beforeImage"
             :after-image="props.project.afterImage" />
         </div>
       </UContainer>
